@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.36324.19
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PR5_new", "PR5_new\PR5_new.csproj", "{9E802EEE-66AD-4DF2-80AC-89FD14E9558A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HashPasswords", "HashPasswords\HashPasswords.csproj", "{7C1673A9-49F5-43BD-9C04-DE43C09B75CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E802EEE-66AD-4DF2-80AC-89FD14E9558A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E802EEE-66AD-4DF2-80AC-89FD14E9558A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E802EEE-66AD-4DF2-80AC-89FD14E9558A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E802EEE-66AD-4DF2-80AC-89FD14E9558A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C1673A9-49F5-43BD-9C04-DE43C09B75CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C1673A9-49F5-43BD-9C04-DE43C09B75CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C1673A9-49F5-43BD-9C04-DE43C09B75CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C1673A9-49F5-43BD-9C04-DE43C09B75CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA37F490-2A51-4F14-BB28-CEC578F5B353}
+	EndGlobalSection
+EndGlobal
